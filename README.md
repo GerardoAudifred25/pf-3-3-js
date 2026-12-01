@@ -70,6 +70,6 @@ Envuelve el flujo de los pasos 2 y 3 dentro de una función principal llamada `i
 
 Si terminaste rápido y quieres un desafío mayor, intenta agregar lo siguiente:
 
-- [ ] **Evitar división por cero:** En tu función `dividir`, muestra un mensaje de error si el segundo número es `0`.
-- [ ] **Nuevas operaciones:** Crea funciones para calcular potencias (`**`) o el residuo de una división (`%`) y agrégalas al menú del `prompt()`.
-- [ ] **Mensajes amigables:** Usa _template literals_ (comillas invertidas `` ` ``) para mostrar resultados más claros, como: `` `El resultado de ${num1} ${operacion} ${num2} es ${resultado}` ``.
+- [x] **Evitar división por cero:** En tu función `dividir`, muestra un mensaje de error si el segundo número es `0`.
+- [x] **Nuevas operaciones:** Crea funciones para calcular potencias (`**`) o el residuo de una división (`%`) y agrégalas al menú del `prompt()`.
+- [x] **Mensajes amigables:** Usa _template literals_ (comillas invertidas `` ` ``) para mostrar resultados más claros, como: `` `El resultado de ${num1} ${operacion} ${num2} es ${resultado}` ``.
